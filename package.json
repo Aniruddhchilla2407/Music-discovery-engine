@@ -1,0 +1,17 @@
+{
+  "name": "m-pro",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "devDependencies": {
+    "@types/passport-spotify": "^2.0.4",
+    "@types/spotify-web-api-node": "^5.0.11"
+  }
+}
